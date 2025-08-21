@@ -10,7 +10,6 @@ Este proyecto proporciona una pequeña CLI (`github_activity.py`) que consulta l
 
 Objetivos principales:
 
-* Practicar consumo de APIs REST y manejo de JSON.
 * Construir una aplicación CLI sencilla con `argparse`.
 * Manejar errores y límites de la API con elegancia.
 
@@ -104,9 +103,5 @@ El script añadirá automáticamente la cabecera `Authorization: token ...` si e
 * Hacer el paquete instalable (`pyproject.toml` / `setup.py`) y registrar un entry point `github-activity`.
 * Implementar cache local (archivo JSON) para reducir peticiones repetidas.
 * Añadir paginación para obtener más de los eventos retornados en la primera página.
-* Agregar color (ANSI) para mejorar la legibilidad en la terminal.
-* Exportar la salida a formatos como JSON, CSV o Markdown (`--format json`).
-* Añadir tests unitarios para `format_event` y `fetch_events` (mockeando la respuesta HTTP).
 
----
 
