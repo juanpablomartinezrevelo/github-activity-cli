@@ -110,16 +110,3 @@ El script añadirá automáticamente la cabecera `Authorization: token ...` si e
 
 ---
 
-## Licencia
-
-Licencia MIT — si quieres que incluya un archivo `LICENSE` lo puedo generar también.
-
----
-
-## Autor
-
-Juan Pablo Martínez (puedes editar este campo con tu nombre, correo y enlace a GitHub si lo deseas).
-
----
-
-Si quieres que convierta esto en `README.md`, que lo traduzca al inglés, o que agregue badges y una sección de `Contributing` más formal, dímelo y lo actualizo.
